@@ -1,0 +1,122 @@
+{
+ "id": "w036",
+ "repo": "rishikunhi",
+ "repository": "https://github.com/boku-kai/rishikunhi",
+ "title": "李思訓碑",
+ "writer": "李邕",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_06.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_06.jpg",
+   "width": 4750,
+   "height": 3478,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_11.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_11.jpg",
+   "width": 4734,
+   "height": 3470,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_04.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_04.jpg",
+   "width": 4766,
+   "height": 3550,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_09.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_09.jpg",
+   "width": 4782,
+   "height": 3542,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_10.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_10.jpg",
+   "width": 4734,
+   "height": 3526,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_05.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_05.jpg",
+   "width": 4886,
+   "height": 3574,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_01.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E5%AE%8B%E6%8B%93_%E5%94%90_%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D_%E6%9D%8E%E6%80%9D%E8%A8%93%E7%A2%91_01.jpg",
+   "width": 4790,
+   "height": 3542,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:LiSiXunBei_by_LiYong.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/LiSiXunBei_by_LiYong.jpg",
+   "width": 286,
+   "height": 400,
+   "license": "Public domain",
+   "artist": "李邕（678年 - 747年）中国唐代の書家",
+   "credit": "http://zh.wikipedia.org/wiki/%E6%9D%8E%E9%82%95",
+   "description": "李思訓碑",
+   "date": "不詳（739年 - 747年）"
+  }
+ ],
+ "books": []
+}
