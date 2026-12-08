@@ -1,0 +1,39 @@
+{
+ "id": "w036",
+ "title": "李思訓碑",
+ "yomi": "りしくんひ",
+ "aliases": [
+  "雲麾将軍碑"
+ ],
+ "writer": "李邕",
+ "writerYomi": "りよう",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "宋拓雲麾将軍碑",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000005_%E5%AE%8B%E6%8B%93%E9%9B%B2%E9%BA%BE%E5%B0%87%E8%BB%8D%E7%A2%91_%E5%86%8A.pdf",
+   "images": "27 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "李思訓碑",
+   "kind": "",
+   "holder": "",
+   "source": "showa-shinsen",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1151255_%E6%98%AD%E5%92%8C%E6%96%B0%E9%81%B8%E7%A2%91%E6%B3%95%E5%B8%96%E5%A4%A7%E8%A6%B3_%E7%AC%AC3%E8%BC%AF_%E7%AC%AC7%E5%B7%BB.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
